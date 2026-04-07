@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Escolar - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>Sistema Escolar</h1>
+            
+            <div class="tabs">
+                <button class="tab-btn active" onclick="mostrarTab('login')">Iniciar Sesión</button>
+                <button class="tab-btn" onclick="mostrarTab('registro')">Registrarse</button>
+            </div>
+
+            <div id="login-form" class="form-container active">
+                <h2>Iniciar Sesión</h2>
+                <form id="login">
+                    <input type="email" id="login-email" placeholder="Correo electrónico" required>
+                    <input type="password" id="login-password" placeholder="Contraseña" required>
+                    <button type="submit">Ingresar</button>
+                </form>
+                <div id="login-error" class="error-message"></div>
+            </div>
+
+            <div id="registro-form" class="form-container">
+                <h2>Registrarse</h2>
+                <form id="registro">
+                    <input type="email" id="reg-email" placeholder="Correo electrónico" required>
+                    <input type="password" id="reg-password" placeholder="Contraseña" required>
+                    <input type="text" id="reg-rut" placeholder="RUT" required>
+                    <input type="text" id="reg-primer-nombre" placeholder="Primer nombre" required>
+                    <input type="text" id="reg-segundo-nombre" placeholder="Segundo nombre">
+                    <input type="text" id="reg-apellido-paterno" placeholder="Apellido paterno" required>
+                    <input type="text" id="reg-apellido-materno" placeholder="Apellido materno">
+                    <select id="reg-rol">
+                        <option value="estudiante">Estudiante</option>
+                        <option value="profesor">Profesor</option>
+                        <option value="apoderado">Apoderado</option>
+                        <option value="director">Director</option>
+                    </select>
+                    <button type="submit">Registrarse</button>
+                </form>
+                <div id="registro-error" class="error-message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

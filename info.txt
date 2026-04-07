@@ -1,0 +1,25 @@
+backendsistema-escolar/
+│
+├── backend/                 # Todo el código Python (API)
+│   ├── main.py              # Punto de entrada de FastAPI
+│   ├── models.py            # Definición de las tablas (SQLAlchemy)
+│   ├── database/            # Configuración de base de datos
+│   │   └── connection.py    # Conexión a MySQL, sesión, base declarativa
+│   ├── schemas/             # Modelos Pydantic (validación de datos)
+│   │   └── __init__.py
+│   ├── routers/             # Endpoints organizados por tema (usuarios, publicaciones, etc.)
+│   │   └── __init__.py
+│   └── utils/               # Funciones auxiliares (hashear contraseñas, subir archivos)
+│       └── __init__.py
+│
+├── frontend/                # Para más adelante (HTML, CSS, JS)
+│
+├── uploads/                 # Carpeta donde se guardarán imágenes/videos
+│   ├── perfiles/
+│   ├── publicaciones/
+│   └── mensajes/
+│
+├── venv/                    # Entorno virtual (no se sube a GitHub)
+│
+├── requirements.txt         # Dependencias del proyecto
+└── .gitignore               # Archivos que no queremos en Git
